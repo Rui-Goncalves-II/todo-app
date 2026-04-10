@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { supabase } from "../app/lib/supabaseClient";
+import { supabase } from "./lib/supabaseClient";
 
 type Task = {
   id: number;
